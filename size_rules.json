@@ -1,0 +1,508 @@
+[
+  {
+    "name": "座椅",
+    "axis": "高度",
+    "low": 25,
+    "high": 150,
+    "ref": 85,
+    "tags": [
+      "stool",
+      "chair",
+      "folding_chair",
+      "highchair"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "沙发",
+    "axis": "最长边",
+    "low": 60,
+    "high": 400,
+    "ref": 180,
+    "tags": [
+      "sofa"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "桌子",
+    "axis": "高度",
+    "low": 30,
+    "high": 130,
+    "ref": 75,
+    "tags": [
+      "table",
+      "table-tennis_table"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "柜体",
+    "axis": "最长边",
+    "low": 35,
+    "high": 300,
+    "ref": 150,
+    "tags": [
+      "cabinet",
+      "locker"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "置物架",
+    "axis": "最长边",
+    "low": 25,
+    "high": 300,
+    "ref": 120,
+    "tags": [
+      "storage rack",
+      "tool rack"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "包装箱盒",
+    "axis": "最长边",
+    "low": 8,
+    "high": 150,
+    "ref": 40,
+    "tags": [
+      "carton",
+      "box",
+      "gift box",
+      "hatbox",
+      "tea box",
+      "storage box",
+      "toolbox",
+      "pigment box"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "酒水饮料",
+    "axis": "最长边",
+    "low": 8,
+    "high": 45,
+    "ref": 23,
+    "tags": [
+      "beverage",
+      "milk",
+      "beer_bottle",
+      "liquor",
+      "cocoa_(beverage)",
+      "pop_(soda)",
+      "martini",
+      "yogurt",
+      "beer_can",
+      "pop can"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "杯具",
+    "axis": "最长边",
+    "low": 4,
+    "high": 35,
+    "ref": 12,
+    "tags": [
+      "cup",
+      "teacup",
+      "thermos cup"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "餐具",
+    "axis": "最长边",
+    "low": 6,
+    "high": 60,
+    "ref": 23,
+    "tags": [
+      "bowl",
+      "dish",
+      "soup_bowl"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "洗护用品",
+    "axis": "最长边",
+    "low": 8,
+    "high": 45,
+    "ref": 23,
+    "tags": [
+      "shampoo",
+      "body wash",
+      "laundry detergent",
+      "cleansing_agent",
+      "detergent",
+      "toothpaste"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "书刊",
+    "axis": "最长边",
+    "low": 10,
+    "high": 60,
+    "ref": 28,
+    "tags": [
+      "book",
+      "dictionary",
+      "magazine",
+      "booklet"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "桶",
+    "axis": "最长边",
+    "low": 15,
+    "high": 120,
+    "ref": 43,
+    "tags": [
+      "barrel",
+      "paint bucket",
+      "bucket",
+      "keg",
+      "trash_can"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "盆栽花盆",
+    "axis": "最长边",
+    "low": 8,
+    "high": 250,
+    "ref": 50,
+    "tags": [
+      "flowerpot",
+      "potted plant",
+      "cactus"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "玩具",
+    "axis": "最长边",
+    "low": 5,
+    "high": 150,
+    "ref": 30,
+    "tags": [
+      "toy",
+      "doll",
+      "toy car",
+      "rag_doll"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "墙面装饰",
+    "axis": "最长边",
+    "low": 15,
+    "high": 400,
+    "ref": 95,
+    "tags": [
+      "painting",
+      "signboard",
+      "sign"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "运动球",
+    "axis": "最长边",
+    "low": 15,
+    "high": 35,
+    "ref": 23,
+    "tags": [
+      "basketball",
+      "soccer_ball"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "袋包",
+    "axis": "最长边",
+    "low": 10,
+    "high": 100,
+    "ref": 40,
+    "tags": [
+      "shopping_bag",
+      "handbag",
+      "plastic_bag",
+      "storage bag",
+      "pouch",
+      "clutch_bag",
+      "wallet"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "锅具",
+    "axis": "最长边",
+    "low": 15,
+    "high": 80,
+    "ref": 36,
+    "tags": [
+      "wok",
+      "pot",
+      "pan_(metal_container)"
+    ],
+    "source": "原方案"
+  },
+  {
+    "name": "日用瓶罐",
+    "axis": "最长边",
+    "low": 4,
+    "high": 75,
+    "ref": 22,
+    "tags": [
+      "bottle",
+      "jar",
+      "can",
+      "canister",
+      "aerosol_can",
+      "spray paint",
+      "atomizer",
+      "freshener"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "壶具茶具",
+    "axis": "最长边",
+    "low": 6,
+    "high": 75,
+    "ref": 24,
+    "tags": [
+      "teapot",
+      "teakettle",
+      "kettle",
+      "Tea set"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "桌面游戏",
+    "axis": "最长边",
+    "low": 5,
+    "high": 100,
+    "ref": 32,
+    "tags": [
+      "gameboard",
+      "dice box"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "纸巾",
+    "axis": "最长边",
+    "low": 6,
+    "high": 50,
+    "ref": 20,
+    "tags": [
+      "paper_towel",
+      "toilet_tissue"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "坐垫靠垫",
+    "axis": "最长边",
+    "low": 20,
+    "high": 120,
+    "ref": 50,
+    "tags": [
+      "seat cushion",
+      "cushion"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "篮筐",
+    "axis": "最长边",
+    "low": 15,
+    "high": 100,
+    "ref": 45,
+    "tags": [
+      "basket",
+      "shau ji"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "盥洗盆具",
+    "axis": "最长边",
+    "low": 15,
+    "high": 110,
+    "ref": 45,
+    "tags": [
+      "washbasin",
+      "bedpan"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "洁具水箱",
+    "axis": "最长边",
+    "low": 25,
+    "high": 110,
+    "ref": 65,
+    "tags": [
+      "toilet",
+      "squat toilet",
+      "flushing tank",
+      "cistern"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "轮胎车轮",
+    "axis": "最长边",
+    "low": 12,
+    "high": 150,
+    "ref": 65,
+    "tags": [
+      "wheel"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "手持电器",
+    "axis": "最长边",
+    "low": 10,
+    "high": 65,
+    "ref": 30,
+    "tags": [
+      "drill",
+      "hair_dryer",
+      "bullhorn"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "手持小物",
+    "axis": "最长边",
+    "low": 3,
+    "high": 35,
+    "ref": 14,
+    "tags": [
+      "tape_measure",
+      "calculator",
+      "power bank",
+      "earphone"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "长柄农具",
+    "axis": "最长边",
+    "low": 40,
+    "high": 220,
+    "ref": 130,
+    "tags": [
+      "hoe",
+      "shovel"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "厨用小件",
+    "axis": "最长边",
+    "low": 8,
+    "high": 75,
+    "ref": 30,
+    "tags": [
+      "gourd ladle",
+      "spoon",
+      "knife",
+      "tray"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "小件包装",
+    "axis": "最长边",
+    "low": 3,
+    "high": 70,
+    "ref": 20,
+    "tags": [
+      "glue",
+      "grout",
+      "medicine",
+      "tea_bag",
+      "crisp_(potato_chip)",
+      "dog food",
+      "hot pot base"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "灭火器",
+    "axis": "最长边",
+    "low": 20,
+    "high": 105,
+    "ref": 55,
+    "tags": [
+      "fire_extinguisher"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "台面炉具",
+    "axis": "最长边",
+    "low": 15,
+    "high": 100,
+    "ref": 42,
+    "tags": [
+      "stove"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "讲台接待台",
+    "axis": "最长边",
+    "low": 60,
+    "high": 300,
+    "ref": 130,
+    "tags": [
+      "podium"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "花束花瓶",
+    "axis": "最长边",
+    "low": 10,
+    "high": 150,
+    "ref": 45,
+    "tags": [
+      "bouquet",
+      "vase"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "南瓜",
+    "axis": "最长边",
+    "low": 8,
+    "high": 90,
+    "ref": 32,
+    "tags": [
+      "pumpkin"
+    ],
+    "source": "补充"
+  },
+  {
+    "name": "哑铃",
+    "axis": "最长边",
+    "low": 12,
+    "high": 75,
+    "ref": 32,
+    "tags": [
+      "dumbbell"
+    ],
+    "source": "补充"
+  }
+]
